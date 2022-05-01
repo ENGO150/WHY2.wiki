@@ -1,0 +1,14 @@
+You'll need to run '[configure.sh](https://github.com/ENGO150/WHY2/wiki/Configure)' & '**build.sh**' to run WHY2 test.
+
+The compiled program will be in `out/` folder (as `why2`). Once started, 2 scenarios are possible:
+- 'Test successful!'
+- '[Test failed!](#failed)'
+
+<br>
+
+## Failed
+This means something's messed up with your system (or WHY2, but that shouldn't happen).
+<br>
+There's simple code (in `src/test/main.c`), which takes text stored in variable TEST_TEXT, encrypts it with TEST_KEY and then decrypts with TEST_KEY, again. If **final** output doesn't match TEST_TEXT, 'Test failed!' is printed out. 
+<br>
+*If it's repeated several times, join [our discord](https://dsc.gg/endev) and message me (ENGO_150#1322) or any other developer.*
