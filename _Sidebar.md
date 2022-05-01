@@ -1,0 +1,6 @@
+- [Wiki's homepage](https://github.com/ENGO150/WHY2/wiki)
+- Scripts
+  - [Configure](https://github.com/ENGO150/WHY2/wiki/Configure)
+  - [Build](https://github.com/ENGO150/WHY2/wiki/Build)
+- [Installation](https://github.com/ENGO150/WHY2/wiki/Installation)
+- [Test](https://github.com/ENGO150/WHY2/wiki/Build-(as-test))
