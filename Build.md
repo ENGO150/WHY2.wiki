@@ -1,0 +1,5 @@
+This script (`build.sh`) has 2 uses:
+
+- Flags
+  - [Install](https://github.com/ENGO150/WHY2/wiki/Installation)
+  - [Test](https://github.com/ENGO150/WHY2/wiki/Build-(as-test))
