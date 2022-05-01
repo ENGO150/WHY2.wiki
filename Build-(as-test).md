@@ -1,4 +1,6 @@
-You'll need to run '[configure.sh](https://github.com/ENGO150/WHY2/wiki/Configure)' & '**build.sh**' to run WHY2 test.
+You'll need to run '[configure.sh](https://github.com/ENGO150/WHY2/wiki/Configure)' & '**[build.sh](https://github.com/ENGO150/WHY2/wiki/Build)**' with test flag to compile WHY2's test:
+<br>
+`./build test`
 
 The compiled program will be in `out/` folder (as `why2`). Once started, 2 scenarios are possible:
 - 'Test successful!'
