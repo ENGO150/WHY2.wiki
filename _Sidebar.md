@@ -8,3 +8,4 @@
 - [Functions](https://github.com/ENGO150/WHY2/wiki/Using-in-Your-projects)
   - [Encryption](https://github.com/ENGO150/WHY2/wiki/Encryption)
   - [Decryption](https://github.com/ENGO150/WHY2/wiki/Decryption)
+- [Problem](https://github.com/ENGO150/WHY2/wiki/Reporting-problems)
