@@ -1,1 +1,1 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus sodales.
+If WHY2 doesn't work, check if you ran '[configure.sh](https://github.com/ENGO150/WHY2/wiki/Configure)' and '[build.sh](https://github.com/ENGO150/WHY2/wiki/Build)' with '[install](https://github.com/ENGO150/WHY2/wiki/Installation)' flag properly. thx
