@@ -14,3 +14,7 @@ This means something's messed up with your system (or WHY2, but that shouldn't h
 There's simple code (in `src/test/main.c`), which takes text stored in variable TEST_TEXT, encrypts it with TEST_KEY and then decrypts with TEST_KEY, again. If **final** output doesn't match TEST_TEXT, 'Test failed!' is printed out. 
 <br>
 *If it's repeated several times, join [our discord](https://dsc.gg/endev) and message me (ENGO_150#1322) or any other developer.*
+
+<br>
+
+*The flag can be used with 'debug' flag together so output is ready for [GDB](https://www.sourceware.org/gdb/)...*
