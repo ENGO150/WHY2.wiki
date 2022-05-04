@@ -5,6 +5,7 @@
   - [Build](https://github.com/ENGO150/WHY2/wiki/Build)
 - [Installation](https://github.com/ENGO150/WHY2/wiki/Installation)
 - [Test](https://github.com/ENGO150/WHY2/wiki/Build-(as-test))
+- [WHY2 Application](https://github.com/ENGO150/WHY2/wiki/WHY2-App)
 - [Functions](https://github.com/ENGO150/WHY2/wiki/Using-in-Your-projects)
   - [Encryption](https://github.com/ENGO150/WHY2/wiki/Encryption)
   - [Decryption](https://github.com/ENGO150/WHY2/wiki/Decryption)
