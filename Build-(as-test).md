@@ -6,8 +6,6 @@ The compiled program will be in `out/` folder (as `why2`). Once started, 2 scena
 - 'Test successful!'
 - '[Test failed!](#failed)'
 
-*btw you can run the output with flag 'skipCheck' to skip checking active version*
-
 <br>
 
 ## Failed
