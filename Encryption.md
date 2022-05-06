@@ -15,11 +15,11 @@ inputFlags flags =
     0 //This is boolean to prevent WHY2 core printing.
 };
 ```
-Then you can start encrypting.
+Then you can start [encrypting](#encrypting).
 
 <br>
 
-## First variant:
+## Encrypting
 ```c
 #include <why2/encrypter.h>
 
