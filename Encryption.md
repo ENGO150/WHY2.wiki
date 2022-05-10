@@ -26,3 +26,11 @@ Then you can start [encrypting](#encrypting).
 outputFlags yourText = encryptText("Put here text, you want encrypt...", NULL, flags);
 ```
 The first arg (*Put here text, you want encrypt...*) is the text, you want encrypt. The second arg is in this example NULL, so WHY2 will automatically generate 50 characters key, that will be used (and printed out). You can also use your own key. The third arg is the flags, which you can [see above](#flags).
+
+## Deallocation
+Do not forget to deallocate outputFlags!
+```c
+#include <why2/misc.h>
+
+deallocateOutput(yourText);
+```
