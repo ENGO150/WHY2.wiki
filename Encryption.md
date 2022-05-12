@@ -1,4 +1,4 @@
-if you want to get the code directly, jump to [complete tutorial](#complete-tutorial)...*
+if you want to get the code directly, jump to [complete tutorial](#complete-tutorial)...
 
 To encrypt text, use function `encryptText()` from `<why2/encrypter.h>`. Make sure you've [installed WHY2](https://github.com/ENGO150/WHY2/wiki/Installation)!
 <br>
