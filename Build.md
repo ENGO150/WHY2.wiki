@@ -1,3 +1,5 @@
+## HEY, YOU CAN BUILD WHY2 USING [MAKEFILE](https://github.com/ENGO150/WHY2/blob/stable/Makefile)! (same flags are supported)
+
 This script (`build.sh`) has 2 uses:
 
 - Flags
