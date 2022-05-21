@@ -12,4 +12,8 @@
   - [Decryption](https://github.com/ENGO150/WHY2/wiki/Decryption)
   - Misc
     - [Flags](https://github.com/ENGO150/WHY2/wiki/Flags)
-- [Problem](https://github.com/ENGO150/WHY2/wiki/Reporting-problems)
+- [Exit codes](https://github.com/ENGO150/WHY2/wiki/Exit-codes)
+
+<br>
+
+- [Problem(s)](https://github.com/ENGO150/WHY2/wiki/Reporting-problems)
