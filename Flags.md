@@ -15,6 +15,10 @@ This typedef takes two args: `skipCheck` & `noOutput`.
 <br>
 `noOutput`... uhm.... Prevents from any output lol
 
+<br>
+
+You can also use function `noFlags()` to use default values. (Pass this as 3rd parameter of WHY2 function)
+
 ## outputFlags
 This typedef takes also two args: `outputText` & `usedKey`
 
