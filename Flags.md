@@ -27,3 +27,7 @@ This typedef takes also two args: `outputText` & `usedKey`
 `outputText` is output of WHY2 => encrypted/decrypted text
 <br>
 `usedKey` is key used for encryption (no shit)
+<br>
+`elapsedTime` is time spent on encryption/decryption
+<br>
+`unusedKeySize` represents how many chars of your key are unused
