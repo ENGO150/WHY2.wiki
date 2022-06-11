@@ -11,9 +11,11 @@ This typedef takes two args: `skipCheck` & `noOutput`.
 
 <br>
 
-`skipCheck` skips checking for active version
+`noCheck` skips checking for active version
 <br>
 `noOutput`... uhm.... Prevents from any output lol
+<br>
+`noUpdate` prevents from auto-updating (you don't say)
 
 <br>
 
