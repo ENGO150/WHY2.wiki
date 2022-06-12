@@ -25,3 +25,5 @@ You can also use function `noFlags()` to use default values. (Pass this as 3rd p
 `elapsedTime` is time spent on encryption/decryption
 <br>
 `unusedKeySize` represents how many chars of your key are unused
+<br>
+`exitCode` man... just read [this](https://github.com/ENGO150/WHY2/wiki/Exit-codes)
