@@ -1,11 +1,10 @@
 - [Wiki's homepage](https://github.com/ENGO150/WHY2/wiki)
 - [Versions](https://github.com/ENGO150/WHY2/wiki/Versions)
-- Scripts
+- Preparation
   - [Configure](https://github.com/ENGO150/WHY2/wiki/Configure)
   - [Build](https://github.com/ENGO150/WHY2/wiki/Build)
 - [Installation](https://github.com/ENGO150/WHY2/wiki/Installation)
   - [Compilation](https://github.com/ENGO150/WHY2/wiki/Compilation)
-- [Test](https://github.com/ENGO150/WHY2/wiki/Build-(as-test))
 - [WHY2 Application](https://github.com/ENGO150/WHY2/wiki/WHY2-App)
 - [Functions](https://github.com/ENGO150/WHY2/wiki/Using-in-Your-projects)
   - [Encryption](https://github.com/ENGO150/WHY2/wiki/Encryption)
