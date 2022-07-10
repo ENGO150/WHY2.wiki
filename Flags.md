@@ -13,10 +13,6 @@ If you are here for [inputFlags](#inputFlags) and [outputFlags](#outputFlags):
 <br>
 `noUpdate` prevents from auto-updating (you don't say)
 
-<br>
-
-You can also use function `noFlags()` to use default values. (Pass this as 3rd parameter of WHY2 function)
-
 ## outputFlags
 `outputText` is output of WHY2 => encrypted/decrypted text
 <br>
