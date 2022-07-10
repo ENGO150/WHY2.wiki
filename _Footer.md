@@ -1,1 +1,1 @@
-If WHY2 doesn't work, check if you've run '[configure.sh](https://github.com/ENGO150/WHY2/wiki/Configure)' and '[build.sh](https://github.com/ENGO150/WHY2/wiki/Build)' with '[install](https://github.com/ENGO150/WHY2/wiki/Installation)' flag properly. thx
+If WHY2 doesn't work, check if you've run '[configure.sh](https://github.com/ENGO150/WHY2/wiki/Configure)' and '[make](https://github.com/ENGO150/WHY2/wiki/Build)' with '[install](https://github.com/ENGO150/WHY2/wiki/Installation)' flag properly. thx
