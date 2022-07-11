@@ -12,7 +12,7 @@ Hi. You can find some necessary things about WHY2 here.
 
 If you want to use WHY2 **in Your projects** look [here](https://github.com/ENGO150/WHY2/wiki/Using-in-Your-projects).
 <br>
-To **test** if everything's OK, jump to [testing](https://github.com/ENGO150/WHY2/wiki/Build-(as-test)).
+To **test** if everything's OK, jump to [testing](https://github.com/ENGO150/WHY2/wiki/Build#test).
 
 <br>
 
