@@ -1,4 +1,4 @@
-Currently, there are three exit codes:
+Currently, there are five exit codes:
 
 <br>
 
