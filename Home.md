@@ -17,5 +17,6 @@ To **test** if everything's OK, jump to [testing](https://github.com/ENGO150/WHY
 <br>
 
 [![Codiga](https://api.codiga.io/project/33245/status/svg)](https://app.codiga.io/project/33245/dashboard)
-[![Test WHY2](https://github.com/ENGO150/WHY2/actions/workflows/why2-test.yml/badge.svg)](https://github.com/ENGO150/WHY2/actions/workflows/why2-test.yml)
+[![Test WHY2-core](https://github.com/ENGO150/WHY2/actions/workflows/why2-core-test.yml/badge.svg)](https://github.com/ENGO150/WHY2/actions/workflows/why2-core-test.yml)
+[![Test WHY2-logger](https://github.com/ENGO150/WHY2/actions/workflows/why2-logger-test.yml/badge.svg)](https://github.com/ENGO150/WHY2/actions/workflows/why2-logger-test.yml)
 [![Test Project](https://github.com/ENGO150/WHY2/actions/workflows/why2-project.yml/badge.svg)](https://github.com/ENGO150/WHY2/actions/workflows/why2-project.yml)
