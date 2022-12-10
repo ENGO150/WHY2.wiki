@@ -13,6 +13,9 @@
     - [Flags](https://github.com/ENGO150/WHY2/wiki/Flags)
 - [Exit codes](https://github.com/ENGO150/WHY2/wiki/Exit-codes)
 
+- WHY2-based libs
+  - [Logger](https://github.com/ENGO150/WHY2/wiki/Logger)
+
 <br>
 
 - [Problem(s)](https://github.com/ENGO150/WHY2/wiki/Reporting-problems)
