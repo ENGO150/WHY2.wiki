@@ -42,4 +42,5 @@ There's simple code (in `src/lib/test/main.c`), which takes text stored in varia
 # Clean
 This rule is pretty self-explanatory => it removes any unused files in WHY2 folder. Usage:
 <br>
-`make test`
+`make testCore` for why2-core test
+`make testLogger` for why2-logger test
