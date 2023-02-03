@@ -7,6 +7,10 @@
   |__/  \__| |____||____| |______|   |_______| 
 ```
 
+**THIS WIKI IS OUTDATED AF**
+<br>
+*love ya*
+
 
 Hi. You can find some necessary things about WHY2 here.
 
